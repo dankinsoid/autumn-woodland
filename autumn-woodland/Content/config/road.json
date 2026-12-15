@@ -1,0 +1,8 @@
+{
+  "leafRoad": {
+    "text": "Leaf-strewn path",
+    "shortIdentifier": "al",
+    "tilesFilename": "autumn/road",
+    "moveCost": 75
+  }
+}

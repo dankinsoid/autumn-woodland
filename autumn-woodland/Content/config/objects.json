@@ -1,0 +1,439 @@
+{
+  "autumnTrees": {
+    "name": "Autumn trees",
+    "handler": "static",
+    "types": {
+      "trees": {
+        "templates": {
+          "collection-single-gold-a": {
+            "animation": "autumn/trees/collection-single-gold-a",
+            "mask": [
+              "VV",
+              "VB"
+            ],
+            "allowedTerrains": [
+              "autumn-woodland:autumn",
+              "grass",
+              "dirt"
+            ]
+          },
+          "collection-single-gold-b": {
+            "animation": "autumn/trees/collection-single-gold-b",
+            "mask": [
+              "VV",
+              "VB"
+            ],
+            "allowedTerrains": [
+              "autumn-woodland:autumn",
+              "grass",
+              "dirt"
+            ]
+          },
+          "collection-single-orange-a": {
+            "animation": "autumn/trees/collection-single-orange-a",
+            "mask": [
+              "VV",
+              "VB"
+            ],
+            "allowedTerrains": [
+              "autumn-woodland:autumn",
+              "grass",
+              "dirt"
+            ]
+          },
+          "collection-single-orange-b": {
+            "animation": "autumn/trees/collection-single-orange-b",
+            "mask": [
+              "VV",
+              "VB"
+            ],
+            "allowedTerrains": [
+              "autumn-woodland:autumn",
+              "grass",
+              "dirt"
+            ]
+          },
+          "collection-small-gold": {
+            "animation": "autumn/trees/collection-small-gold",
+            "mask": [
+              "VVV",
+              "VBV",
+              "VBV"
+            ],
+            "allowedTerrains": [
+              "autumn-woodland:autumn",
+              "grass",
+              "dirt"
+            ]
+          },
+          "collection-small-orange": {
+            "animation": "autumn/trees/collection-small-orange",
+            "mask": [
+              "VVV",
+              "VBV",
+              "VBV"
+            ],
+            "allowedTerrains": [
+              "autumn-woodland:autumn",
+              "grass",
+              "dirt"
+            ]
+          },
+          "collection-medium-a": {
+            "animation": "autumn/trees/collection-medium-a",
+            "mask": [
+              "VVVV",
+              "VVBB",
+              "VBBV"
+            ],
+            "allowedTerrains": [
+              "autumn-woodland:autumn",
+              "grass",
+              "dirt"
+            ]
+          },
+          "collection-medium-b": {
+            "animation": "autumn/trees/collection-medium-b",
+            "mask": [
+              "VVVV",
+              "VBBV",
+              "VVBB"
+            ],
+            "allowedTerrains": [
+              "autumn-woodland:autumn",
+              "grass",
+              "dirt"
+            ]
+          },
+          "collection-medium-c": {
+            "animation": "autumn/trees/collection-medium-c",
+            "mask": [
+              "VVVV",
+              "VVBB",
+              "VBBV"
+            ],
+            "allowedTerrains": [
+              "autumn-woodland:autumn",
+              "grass",
+              "dirt"
+            ]
+          },
+          "collection-medium-d": {
+            "animation": "autumn/trees/collection-medium-d",
+            "mask": [
+              "VVVV",
+              "VBBV",
+              "VVBB"
+            ],
+            "allowedTerrains": [
+              "autumn-woodland:autumn",
+              "grass",
+              "dirt"
+            ]
+          },
+          "collection-large-a": {
+            "animation": "autumn/trees/collection-large-a",
+            "mask": [
+              "VVVV",
+              "VBBV",
+              "VBBB",
+              "VVBB"
+            ],
+            "allowedTerrains": [
+              "autumn-woodland:autumn",
+              "grass",
+              "dirt"
+            ]
+          },
+          "collection-large-b": {
+            "animation": "autumn/trees/collection-large-b",
+            "mask": [
+              "VVVV",
+              "VVBB",
+              "VBBB",
+              "VBBV"
+            ],
+            "allowedTerrains": [
+              "autumn-woodland:autumn",
+              "grass",
+              "dirt"
+            ]
+          },
+          "collection-single-burgundy-a": {
+            "animation": "autumn/trees/collection-single-burgundy-a",
+            "mask": [
+              "VV",
+              "VB"
+            ],
+            "allowedTerrains": [
+              "autumn-woodland:autumn",
+              "grass",
+              "dirt"
+            ]
+          },
+          "collection-single-burgundy-b": {
+            "animation": "autumn/trees/collection-single-burgundy-b",
+            "mask": [
+              "VV",
+              "VB"
+            ],
+            "allowedTerrains": [
+              "autumn-woodland:autumn",
+              "grass",
+              "dirt"
+            ]
+          },
+          "collection-single-burgundy-c": {
+            "animation": "autumn/trees/collection-single-burgundy-c",
+            "mask": [
+              "VV",
+              "VB"
+            ],
+            "allowedTerrains": [
+              "autumn-woodland:autumn",
+              "grass",
+              "dirt"
+            ]
+          },
+          "collection-small-burgundy": {
+            "animation": "autumn/trees/collection-small-burgundy",
+            "mask": [
+              "VVV",
+              "VBV",
+              "VBV"
+            ],
+            "allowedTerrains": [
+              "autumn-woodland:autumn",
+              "grass",
+              "dirt"
+            ]
+          },
+          "collection-mono-yellow-medium": {
+            "animation": "autumn/trees/collection-mono-yellow-medium",
+            "mask": [
+              "VVVV",
+              "VVBB",
+              "VBBV"
+            ],
+            "allowedTerrains": [
+              "autumn-woodland:autumn",
+              "grass",
+              "dirt"
+            ]
+          },
+          "collection-mono-yellow-large": {
+            "animation": "autumn/trees/collection-mono-yellow-large",
+            "mask": [
+              "VVVV",
+              "VVBB",
+              "VBBB",
+              "VBBV"
+            ],
+            "allowedTerrains": [
+              "autumn-woodland:autumn",
+              "grass",
+              "dirt"
+            ]
+          },
+          "collection-mono-copper-medium": {
+            "animation": "autumn/trees/collection-mono-copper-medium",
+            "mask": [
+              "VVVV",
+              "VBBV",
+              "VVBB"
+            ],
+            "allowedTerrains": [
+              "autumn-woodland:autumn",
+              "grass",
+              "dirt"
+            ]
+          },
+          "collection-mono-burgundy-large": {
+            "animation": "autumn/trees/collection-mono-burgundy-large",
+            "mask": [
+              "VVVV",
+              "VBBV",
+              "VBBB",
+              "VVBB"
+            ],
+            "allowedTerrains": [
+              "autumn-woodland:autumn",
+              "grass",
+              "dirt"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "autumnBushes": {
+    "name": "Autumn bushes",
+    "handler": "static",
+    "types": {
+      "bushes": {
+        "templates": {
+          "bush-1": {
+            "animation": "autumn/bushes/bush-1",
+            "mask": [
+              "VVV",
+              "VBV"
+            ],
+            "allowedTerrains": [
+              "autumn-woodland:autumn",
+              "grass",
+              "dirt"
+            ]
+          },
+          "bush-2": {
+            "animation": "autumn/bushes/bush-2",
+            "mask": [
+              "VVV",
+              "VBV"
+            ],
+            "allowedTerrains": [
+              "autumn-woodland:autumn",
+              "grass",
+              "dirt"
+            ]
+          },
+          "bush-3": {
+            "animation": "autumn/bushes/bush-3",
+            "mask": [
+              "VVV",
+              "VBV"
+            ],
+            "allowedTerrains": [
+              "autumn-woodland:autumn",
+              "grass",
+              "dirt"
+            ]
+          },
+          "bush-4": {
+            "animation": "autumn/bushes/bush-4",
+            "mask": [
+              "VVV",
+              "VBV"
+            ],
+            "allowedTerrains": [
+              "autumn-woodland:autumn",
+              "grass",
+              "dirt"
+            ]
+          },
+          "bush-5": {
+            "animation": "autumn/bushes/bush-5",
+            "mask": [
+              "VV",
+              "VB"
+            ],
+            "allowedTerrains": [
+              "autumn-woodland:autumn",
+              "grass",
+              "dirt"
+            ]
+          },
+          "bush-6": {
+            "animation": "autumn/bushes/bush-6",
+            "mask": [
+              "VV",
+              "VB"
+            ],
+            "allowedTerrains": [
+              "autumn-woodland:autumn",
+              "grass",
+              "dirt"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "autumnFallenLeaves": {
+    "name": "Fallen leaves",
+    "handler": "generic",
+    "types": {
+      "leaves": {
+        "templates": {
+          "gold-1": {
+            "animation": "autumn/leaves/gold-1",
+            "mask": [
+              "VV",
+              "VV"
+            ],
+            "zIndex": 100,
+            "allowedTerrains": [
+              "autumn-woodland:autumn",
+              "grass",
+              "dirt"
+            ]
+          },
+          "gold-2": {
+            "animation": "autumn/leaves/gold-2",
+            "mask": [
+              "VV",
+              "VV"
+            ],
+            "zIndex": 100,
+            "allowedTerrains": [
+              "autumn-woodland:autumn",
+              "grass",
+              "dirt"
+            ]
+          },
+          "copper-1": {
+            "animation": "autumn/leaves/copper-1",
+            "mask": [
+              "VV",
+              "VV"
+            ],
+            "zIndex": 100,
+            "allowedTerrains": [
+              "autumn-woodland:autumn",
+              "grass",
+              "dirt"
+            ]
+          },
+          "copper-2": {
+            "animation": "autumn/leaves/copper-2",
+            "mask": [
+              "VV",
+              "VV"
+            ],
+            "zIndex": 100,
+            "allowedTerrains": [
+              "autumn-woodland:autumn",
+              "grass",
+              "dirt"
+            ]
+          },
+          "mixed-1": {
+            "animation": "autumn/leaves/mixed-1",
+            "mask": [
+              "VV",
+              "VV"
+            ],
+            "zIndex": 100,
+            "allowedTerrains": [
+              "autumn-woodland:autumn",
+              "grass",
+              "dirt"
+            ]
+          },
+          "mixed-2": {
+            "animation": "autumn/leaves/mixed-2",
+            "mask": [
+              "VV",
+              "VV"
+            ],
+            "zIndex": 100,
+            "allowedTerrains": [
+              "autumn-woodland:autumn",
+              "grass",
+              "dirt"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

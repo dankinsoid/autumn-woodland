@@ -1,0 +1,24 @@
+{
+  "name": "Autumn Woodland",
+  "description": "Autumn grass, trees, bushes, fallen-leaf patches and a leaf-strewn road for adventure maps.",
+  "modType": "Mechanics",
+  "author": "dankinsoid",
+  "version": "0.2.0",
+  "compatibility": {
+    "min": "1.7.5"
+  },
+  "terrains": [
+    "config/terrain.json"
+  ],
+  "objects": [
+    "config/objects.json"
+  ],
+  "roads": [
+    "config/road.json"
+  ],
+  "templates": [
+    "config/templates.json"
+  ],
+  "licenseName": "CC-BY-SA 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/"
+}

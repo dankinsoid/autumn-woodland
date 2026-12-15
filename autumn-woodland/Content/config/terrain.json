@@ -1,0 +1,34 @@
+{
+  "autumn": {
+    "text": "Autumn woodland",
+    "shortIdentifier": "au",
+    "type": [],
+    "allowedLayers": [
+      "surface",
+      "unknown"
+    ],
+    "tiles": "autumn/terrain",
+    "moveCost": 100,
+    "river": "waterRiver",
+    "battleFields": [
+      "dirt_birches",
+      "dirt_pines"
+    ],
+    "minimapUnblocked": [
+      123,
+      75,
+      38
+    ],
+    "minimapBlocked": [
+      79,
+      48,
+      24
+    ],
+    "music": [
+      "Dirt.mp3"
+    ],
+    "horseSound": "horse00",
+    "horseSoundPenalty": "horse20",
+    "terrainViewPatterns": "normal"
+  }
+}
