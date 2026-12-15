@@ -2,9 +2,9 @@
 
 An early VCMI mod for building autumn areas on adventure maps. It adds golden grass, a leaf-strewn road, autumn trees and bushes. A test map is included in `examples/`.
 
-![Autumn Emberglade in VCMI](screenshots/emberglade-game.png)
+![A random map generated with the Autumn Woodland template](screenshots/autumn-woodland-random-map.png)
 
-Autumn Emberglade is a visual showcase map with a Rampart town and autumn woodland.
+A map generated with the bundled `Autumn Woodland` random map template. Town, mines and other adventure objects in the screenshot are Heroes III content and are not part of this mod.
 
 ## Requirements
 
